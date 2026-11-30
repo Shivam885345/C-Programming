@@ -1,9 +1,10 @@
-#include <stdio.h>
-int main (){
-    float a,b,c;
-    printf("enter the value of a and b ");
-    scanf("%f%f",&a,&b);
-    c=a*b;
-    printf("the value of c is %f",c);
-    return 0;
+#include<stdio.h>
+int main(){
+    for(int i=1;i<=4;i++){
+        for(int j=1;j<=4;j++){
+        printf("*");
+    }
+    printf("\n");
+}
+return 0;
 }

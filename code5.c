@@ -1,20 +1,18 @@
-#include <stdio.h>
-int main()
-{
-    int a;
-    printf("enter the value of a : ");
-    scanf("%d", &a);
-    if (a > 0)
-    {
-        printf("positive");
+#include<stdio.h>
+int main(){
+    int n;
+    printf("take a value n:");
+    scanf("%d",&n);
+    for(int i=1;i<=n;i++){
+        int a=1;
+        for(int j =1;j<=n;j++){
+            printf("%d",j);
+            a=a+2;
+        }
     }
-    else if (a < 0)
-    {
-        printf("negative");
-    }
-    else
-    {
-        printf("zero");
-    }
-    return 0;
-}
+    
+            
+        
+        
+
+    
